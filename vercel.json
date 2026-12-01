@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "scan", "value": "(?<local>.+)" }],
+      "destination": "https://kashrut.shevetahim.com/ruta/qr?scan=:local",
+      "permanent": false
+    }
+  ]
+}
